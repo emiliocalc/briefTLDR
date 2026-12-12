@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-12",
+    "pdf": "data/daily_summaries/2026-12-12_p3.pdf",
+    "md": "data/daily_summaries/2026-12-12_p3.md",
+    "chart": "data/daily_summaries/2026-12-12_chart.json"
+  },
+  {
     "date": "2026-12-11",
     "pdf": "data/daily_summaries/2026-12-11_p3.pdf",
     "md": "data/daily_summaries/2026-12-11_p3.md",
